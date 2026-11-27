@@ -1,0 +1,36 @@
+/* Shared styles that override Bootstrap. Coordinate before editing. */
+:root {
+  --ojt-navy: #14213d;
+  --ojt-student: #1d6fb8;
+  --ojt-advisor: #b45309;
+  --ojt-accent: #f2b134;
+  --ojt-soft: #f2f4f7;
+}
+body { display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1; }
+section[id] { scroll-margin-top: 4rem; }
+.site-nav { background: #fff; border-bottom: 1px solid #e3e7ee; }
+.brand-accent { color: var(--ojt-student); }
+.btn-brand {
+  --bs-btn-bg: var(--ojt-accent);
+  --bs-btn-border-color: var(--ojt-accent);
+  --bs-btn-color: var(--ojt-navy);
+  --bs-btn-hover-bg: #ffc552;
+  --bs-btn-hover-border-color: #ffc552;
+  --bs-btn-hover-color: var(--ojt-navy);
+  --bs-btn-active-bg: #dc9d22;
+  --bs-btn-active-border-color: #dc9d22;
+  font-weight: 600;
+}
+.hero { background: var(--ojt-navy); color: #fff; }
+.preview-card { border: 0; border-radius: 1rem; }
+.role-card { border-top: .35rem solid; }
+.role-student { border-top-color: var(--ojt-student); }
+.role-advisor { border-top-color: var(--ojt-advisor); }
+.role-card li { margin-bottom: .4rem; }
+.how { background: var(--ojt-soft); }
+.step-number {
+  display: inline-grid; place-items: center; width: 2.25rem; height: 2.25rem;
+  border-radius: 50%; background: var(--ojt-navy); color: #fff; font-weight: 700;
+}
+.site-footer { background: var(--ojt-navy); color: #cfd6e4; }
